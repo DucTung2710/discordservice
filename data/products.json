@@ -1,0 +1,260 @@
+[
+  {
+    "category": "Nitro",
+    "products": [
+      {
+        "id": "nitro-boost",
+        "name": "Nitro Boost",
+        "description": "Dịch vụ Nitro Boost. Yêu cầu xử lý riêng qua admin sau khi đặt đơn. Không nhập mật khẩu hoặc 2FA trên web.",
+        "badges": [
+          "Cần login"
+        ],
+        "options": [
+          {
+            "id": "1-thang",
+            "name": "1 tháng",
+            "price": 90000,
+            "priceLabel": "90.000 VND"
+          },
+          {
+            "id": "2-thang",
+            "name": "2 tháng",
+            "price": 115000,
+            "priceLabel": "115.000 VND"
+          },
+          {
+            "id": "gia-han",
+            "name": "Gia hạn",
+            "price": 110000,
+            "priceLabel": "110.000 VND"
+          },
+          {
+            "id": "trial-3-thang",
+            "name": "Trial 3 tháng",
+            "price": 70000,
+            "priceLabel": "70.000 VND"
+          },
+          {
+            "id": "12-thang",
+            "name": "12 tháng",
+            "price": 850000,
+            "priceLabel": "850.000 VND"
+          }
+        ]
+      },
+      {
+        "id": "nitro-boost-6-12-thang-gia-han-tu-dong",
+        "name": "Nitro Boost 6 - 12 Tháng Giá Hạn Tự Động",
+        "description": "Không cần mail. Cần số điện thoại. Admin sẽ liên hệ sau khi đặt đơn.",
+        "badges": [
+          "Cần SĐT"
+        ],
+        "options": [
+          {
+            "id": "4-thang",
+            "name": "4 tháng",
+            "price": 280000,
+            "priceLabel": "280.000 VND"
+          },
+          {
+            "id": "6-thang",
+            "name": "6 tháng",
+            "price": 400000,
+            "priceLabel": "400.000 VND"
+          },
+          {
+            "id": "8-thang",
+            "name": "8 tháng",
+            "price": 510000,
+            "priceLabel": "510.000 VND"
+          },
+          {
+            "id": "10-thang",
+            "name": "10 tháng",
+            "price": 620000,
+            "priceLabel": "620.000 VND"
+          },
+          {
+            "id": "12-thang",
+            "name": "12 tháng",
+            "price": 730000,
+            "priceLabel": "730.000 VND"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Boost Server",
+    "products": [
+      {
+        "id": "boost-server",
+        "name": "Boost Server",
+        "description": "Dịch vụ boost server Discord. Giá có thể thay đổi tùy thời điểm.",
+        "badges": [
+          "Cần server",
+          "Không cần login"
+        ],
+        "options": [
+          {
+            "id": "14x-boost-1-thang",
+            "name": "14x Boost / 1 tháng",
+            "price": 220000,
+            "priceLabel": "220.000 VND"
+          },
+          {
+            "id": "14x-boost-3-thang",
+            "name": "14x Boost / 3 tháng",
+            "price": 450000,
+            "priceLabel": "450.000 VND"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Decor",
+    "products": [
+      {
+        "id": "decor-dang-login",
+        "name": "Decor - Đang Login",
+        "description": "Dịch vụ Decor dạng login. Khách cần tài khoản, nhưng website không được thu mật khẩu hoặc 2FA. Admin sẽ liên hệ và xử lý riêng.",
+        "badges": [
+          "Cần login"
+        ],
+        "options": [
+          {
+            "id": "decor-6k",
+            "name": "Decor 6k",
+            "price": 23000,
+            "priceLabel": "23.000 VND"
+          },
+          {
+            "id": "decor-79k",
+            "name": "Decor 79k",
+            "price": 35000,
+            "priceLabel": "35.000 VND"
+          },
+          {
+            "id": "decor-92k",
+            "name": "Decor 92k",
+            "price": 50000,
+            "priceLabel": "50.000 VND"
+          },
+          {
+            "id": "decor-105k",
+            "name": "Decor 105k",
+            "price": 63000,
+            "priceLabel": "63.000 VND"
+          },
+          {
+            "id": "decor-111k",
+            "name": "Decor 111k",
+            "price": 70000,
+            "priceLabel": "70.000 VND"
+          },
+          {
+            "id": "decor-118k",
+            "name": "Decor 118k",
+            "price": 75000,
+            "priceLabel": "75.000 VND"
+          },
+          {
+            "id": "decor-131k",
+            "name": "Decor 131k",
+            "price": 80000,
+            "priceLabel": "80.000 VND"
+          },
+          {
+            "id": "decor-141k",
+            "name": "Decor 141k",
+            "price": 95000,
+            "priceLabel": "95.000 VND"
+          },
+          {
+            "id": "decor-146k",
+            "name": "Decor 146k",
+            "price": 100000,
+            "priceLabel": "100.000 VND"
+          },
+          {
+            "id": "decor-158k",
+            "name": "Decor 158k",
+            "price": 105000,
+            "priceLabel": "105.000 VND"
+          },
+          {
+            "id": "decor-170k",
+            "name": "Decor 170k",
+            "price": 122000,
+            "priceLabel": "122.000 VND"
+          },
+          {
+            "id": "decor-189k",
+            "name": "Decor 189k",
+            "price": 125000,
+            "priceLabel": "125.000 VND"
+          }
+        ]
+      },
+      {
+        "id": "decor-dang-gift",
+        "name": "Decor - Dạng Gift",
+        "description": "Dịch vụ Decor dạng gift. Không bắt buộc nhập mật khẩu. Cần nhập Discord username hoặc Discord ID người nhận.",
+        "badges": [
+          "Không cần login"
+        ],
+        "options": [
+          {
+            "id": "decor-6k",
+            "name": "Decor 6k",
+            "price": 42000,
+            "priceLabel": "42.000 VND"
+          },
+          {
+            "id": "decor-79k",
+            "name": "Decor 79k",
+            "price": 60000,
+            "priceLabel": "60.000 VND"
+          },
+          {
+            "id": "decor-105k",
+            "name": "Decor 105k",
+            "price": 80000,
+            "priceLabel": "80.000 VND"
+          },
+          {
+            "id": "decor-111k",
+            "name": "Decor 111k",
+            "price": 95000,
+            "priceLabel": "95.000 VND"
+          },
+          {
+            "id": "decor-131k",
+            "name": "Decor 131k",
+            "price": 110000,
+            "priceLabel": "110.000 VND"
+          },
+          {
+            "id": "decor-141k",
+            "name": "Decor 141k",
+            "price": 120000,
+            "priceLabel": "120.000 VND"
+          },
+          {
+            "id": "decor-146k",
+            "name": "Decor 146k",
+            "price": 130000,
+            "priceLabel": "130.000 VND"
+          },
+          {
+            "id": "decor-198k",
+            "name": "Decor 198k",
+            "price": 140000,
+            "priceLabel": "140.000 VND"
+          }
+        ]
+      }
+    ]
+  }
+]

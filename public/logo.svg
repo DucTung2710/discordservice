@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">BủmBủm Store</title>
+  <desc id="desc">Planet logo for a Discord service shop</desc>
+  <defs>
+    <linearGradient id="planet" x1="22" x2="96" y1="24" y2="96" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8EA7FF"/>
+      <stop offset="0.55" stop-color="#7C5CFF"/>
+      <stop offset="1" stop-color="#39E6C2"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="12" x2="108" y1="74" y2="46" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39E6C2"/>
+      <stop offset="0.45" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#9E7BFF"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="#101426"/>
+  <circle cx="60" cy="60" r="34" fill="url(#planet)" filter="url(#glow)"/>
+  <path d="M17 71c15 12 55 12 86-9 3-2 6-1 7 2 2 4-1 8-6 11-33 21-75 21-93 7-4-3-4-8-1-11 2-2 5-2 7 0Z" fill="url(#ring)" opacity=".92"/>
+  <path d="M43 48c6-6 18-9 29-4" fill="none" stroke="#F7FAFF" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  <circle cx="43" cy="33" r="4" fill="#F9D77E"/>
+  <circle cx="89" cy="31" r="3" fill="#F7FAFF"/>
+  <circle cx="91" cy="86" r="4" fill="#39E6C2"/>
+</svg>
